@@ -5,6 +5,8 @@ Two different types of list tag like below.
 
 unordered list is use `<ul></ul>` and ordered list is use `<ol></ol>`
 
+and `<li></li>` mean is `list item`, it's should be located inside of `<ul></ul>` or `<ol></ol>`
+
 ## unordered list <ul></ul>
 ### code
 ```
