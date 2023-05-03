@@ -14,6 +14,7 @@ Define the environment and setup our html code and it's invisible to user. (titl
 Displayed every contents(visible) to user.
 
 
+# Structure Example
 ```
 <!DOCTYPE html>
 <html>
