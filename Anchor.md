@@ -18,3 +18,15 @@ So, we have to use `href` attributes to define `where we go?` like below.
 
 # `target` Attributes
 default value of target attributes is `_self` and it's mean is create new tab or not when you click and move to `href` web site.
+
+## `targer="_self"`
+Would not create new tab, just would be show on same tab the new web site.
+```
+<a href="http://www.google.com" target="_self">Go to google.com</a>
+```
+
+## `target="_blank"`
+Just created new tab and the web site is shown.
+```
+<a href="http://www.google.com" target="_blank">Go to google.com</a>
+```
