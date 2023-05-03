@@ -6,7 +6,7 @@ Two different types of list tag like below.
 unordered list is use <ul></ul> and ordered list is use <ol></ol>
 
 ## unordered list <ul></ul>
-###code
+### code
 ```
 <ul>
     <h1>list item(li) tag</h1>
@@ -19,5 +19,5 @@ unordered list is use <ul></ul> and ordered list is use <ol></ol>
 ```
 ### output
 ```
-![image](https://user-images.githubusercontent.com/118165975/235899627-b642443d-19c7-4290-9ad0-06dd1fbf847c.png)
+![li tag](https://user-images.githubusercontent.com/118165975/235899883-e0c9593c-ad4b-44ae-af73-cdd3741c12b7.png)
 ```
