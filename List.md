@@ -18,6 +18,4 @@ unordered list is use <ul></ul> and ordered list is use <ol></ol>
 </ul>
 ```
 ### output
-```
 ![li tag](https://user-images.githubusercontent.com/118165975/235899883-e0c9593c-ad4b-44ae-af73-cdd3741c12b7.png)
-```
