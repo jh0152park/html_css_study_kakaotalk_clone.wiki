@@ -11,3 +11,10 @@ In addition `src' mean is source and can use img tag as below.
 <img src="https://extmovie.com/files/attach/images/135/220/794/010/1e943e47f031030b1f6484ac81333dbd.jpeg"/>
 ```
 
+# Local Image
+We can use local image file too as below !
+```
+<img src="cool_dog.jpg"/>
+```
+
+The most important thing is have to write together the extension of image file name. and that image file have to located same path with html file.
