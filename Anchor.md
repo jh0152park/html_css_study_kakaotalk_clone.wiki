@@ -12,3 +12,6 @@ So, we have to use `href` attributes to define `where we go?` like below.
 ```
 <a href="http://www.google.com">Go to google.com</a>
 ```
+
+# -Target Attributes
+default value of target attributes is `_self` and it's mean is create new tab or not when you click and move to `href` web site.
