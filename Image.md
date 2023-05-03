@@ -18,3 +18,4 @@ We can use local image file too as below !
 ```
 
 The most important thing is have to write together the extension of image file name. and that image file have to located same path with html file.
+(because its most easy way to show our image and actually we can use even a image file not located same path when we exactly know the path of image file and extension.)
