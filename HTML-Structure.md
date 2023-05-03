@@ -12,3 +12,17 @@ Define the environment and setup our html code and it's invisible to user. (titl
 
 ## Body
 Displayed every contents(visible) to user.
+
+
+```
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>HTML Example</title>
+    </head>
+    <body>
+        <h1>Hello, World!</h1>
+        <img src="https://mblogthumb-phinf.pstatic.net/MjAxODEwMTZfNDEg/MDAxNTM5Njk4NjU0NDkz.an41kaSsj1dogdOpJaK8_H2q73KalyWOJZv5NMujGkog.1AFVrk1O-AFzGi1CrbhbALsdEw6r-jLHgBt2IDz19YAg.JPEG.duckyworld/20181010_214248.jpg?type=w800">
+    </body>
+</html>
+```
