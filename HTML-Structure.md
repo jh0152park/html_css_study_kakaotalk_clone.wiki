@@ -10,6 +10,22 @@ Every codes are to be html code between `<html>` tag and `</html>` tag.
 ## Head
 Define the environment and setup our html code and it's invisible to user. (title, etc...)
 
+## Meta Tag
+Meta tag is kind of extra informations like description or charset etc...
+
+### Description
+Description is literally shown description about our html code.
+
+`Netflix - Watch TV Shows Online, Watch Movies Online` is title of html code and below thing is description!
+
+
+![image](https://user-images.githubusercontent.com/118165975/235940842-7e752c4d-2301-417f-98b1-2d8b8f2d6734.png)
+
+
+### Charset
+Charset mean is character setting, so it's explain to browser about the way of rendering our html code.
+
+
 ## Body
 Displayed every contents(visible) to user.
 
@@ -20,6 +36,8 @@ Displayed every contents(visible) to user.
 <html>
     <head>
         <title>HTML Example</title>
+        <meta charset="utf-8-sig" />
+        <meta name="description" content="This is my website!"/>
     </head>
     <body>
         <h1>Hello, World!</h1>
