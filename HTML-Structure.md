@@ -6,6 +6,8 @@ Every browsers(chrome, edge, firefox, safari, whatever) do not say anything even
 # <html></html>
 Every codes are to be html code between `<html>` tag and `</html>` tag.
 
+In addition the `lang` attribute mean is `language', and it's helpful to browser know which language is main language at our html or web site.
+
 # Head and Body
 ## Head
 Define the environment and setup our html code and it's invisible to user. (title, etc...)
@@ -33,7 +35,7 @@ Displayed every contents(visible) to user.
 # Structure Example
 ```
 <!DOCTYPE html>
-<html>
+<html lang="kr">
     <head>
         <title>HTML Example</title>
         <meta charset="utf-8-sig" />
